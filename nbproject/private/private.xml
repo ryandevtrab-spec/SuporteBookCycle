@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/view/JFrmLogin.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/view/JFrmSuporte.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/service/LoginService.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/service/SuporteClient.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/dto/ChamadoDTO.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/dto/ResolucaoChamadoDTO.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/dto/UsuarioResumoDTO.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/dto/LivroResumoDTO.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/dto/ChamadoDetalhesResponseDTO.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/view/style/PainelComFundo.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/view/JFrmCadastro.java</file>
+            <file>file:/C:/Users/ryanm/Documents/NetBeansProjects/Suporte2.0/src/view/style/BordaArredondada.java</file>
+        </group>
+    </open-files>
+</project-private>
